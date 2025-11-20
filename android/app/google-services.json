@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "952653386964",
+    "project_id": "firestorepost",
+    "storage_bucket": "firestorepost.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:952653386964:android:621bb894f9cd732036d741",
+        "android_client_info": {
+          "package_name": "com.example.firestorepost"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoA_wXgfJME8FyA-kVdsy4H7-6_pGBrqc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
